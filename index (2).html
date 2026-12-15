@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional de Fernando do Nascimento, Analista de Testes Júnior e QA.">
+  <meta name="theme-color" content="#101827">
+  <title>Fernando do Nascimento | QA & Qualidade de Software</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #111c2e;
+      --panel-2: #16243a;
+      --text: #edf3fb;
+      --muted: #a8b6ca;
+      --line: rgba(180, 199, 225, .16);
+      --accent: #63d5c4;
+      --accent-2: #78aaff;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: radial-gradient(circle at 80% 0%, #172b48 0, transparent 32%), var(--bg);
+      color: var(--text); font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--accent); }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 10; backdrop-filter: blur(16px);
+      background: rgba(11,18,32,.82); border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .04em; }
+    .brand span { color: var(--accent); }
+    nav { display: flex; flex-wrap: wrap; gap: 20px; font-size: .92rem; color: var(--muted); }
+    .hero { padding: 88px 0 72px; display: grid; grid-template-columns: 1.5fr .8fr; gap: 48px; align-items: center; }
+    .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .16em; font-size: .78rem; font-weight: 800; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.6rem); line-height: 1.05; letter-spacing: -.045em; margin: 14px 0 18px; }
+    h1 span { color: var(--accent); }
+    .lead { color: var(--muted); font-size: 1.12rem; max-width: 660px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; padding: 11px 17px; border-radius: 10px; font-weight: 750; border: 1px solid var(--line); }
+    .button.primary { background: var(--accent); color: #071521; border-color: var(--accent); }
+    .button:hover { transform: translateY(-1px); }
+    .hero-card { background: linear-gradient(145deg, rgba(99,213,196,.12), rgba(120,170,255,.08)); border: 1px solid var(--line); border-radius: 22px; padding: 28px; }
+    .monogram { width: 76px; height: 76px; display: grid; place-items: center; border-radius: 20px; color: #071521; background: linear-gradient(135deg, var(--accent), var(--accent-2)); font-size: 1.8rem; font-weight: 900; margin-bottom: 20px; }
+    .quick { display: grid; gap: 13px; color: var(--muted); font-size: .94rem; }
+    .quick strong { color: var(--text); display: block; font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; }
+    section { padding: 54px 0; border-top: 1px solid var(--line); }
+    .section-kicker { color: var(--accent); font-size: .76rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    h2 { margin: 7px 0 22px; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.03em; }
+    .intro { color: var(--muted); max-width: 780px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.08rem; }
+    .card p, .card li { color: var(--muted); }
+    .card p { margin: 8px 0 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+    .tag { border: 1px solid rgba(99,213,196,.25); color: #baf2e9; background: rgba(99,213,196,.07); border-radius: 999px; padding: 5px 10px; font-size: .8rem; }
+    .timeline { display: grid; gap: 16px; }
+    .role { position: relative; padding-left: 24px; }
+    .role:before { content: ""; position: absolute; left: 0; top: 8px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px rgba(99,213,196,.12); }
+    .period { color: var(--accent); font-size: .85rem; font-weight: 750; }
+    .role h3 { margin: 4px 0; }
+    .role p { margin: 7px 0 0; color: var(--muted); }
+    .skill-list { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill-list span { padding: 9px 13px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 10px; }
+    .contact { display: flex; flex-wrap: wrap; gap: 12px; }
+    footer { border-top: 1px solid var(--line); padding: 25px 0 38px; color: var(--muted); font-size: .88rem; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding: 60px 0 48px; gap: 28px; }
+      .grid { grid-template-columns: 1fr; }
+      .nav { align-items: flex-start; padding: 15px 0; flex-direction: column; }
+      nav { gap: 12px; }
+      section { padding: 42px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#inicio">FERNANDO<span>.</span>QA</a>
+      <nav aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container hero" id="inicio">
+      <div>
+        <div class="eyebrow">Quality Assurance · Software Testing</div>
+        <h1>Fernando do <span>Nascimento</span></h1>
+        <p class="lead">Analista de Testes Júnior com experiência em testes funcionais, regressão e validação de dados. Atuação em projeto de modernização de sistema corporativo, com foco na qualidade de software e colaboração com equipes ágeis.</p>
+        <div class="actions">
+          <a class="button primary" href="#projetos">Conheça meus projetos</a>
+          <a class="button" href="https://www.linkedin.com/in/fernando-do-nascimento-728204270/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <div class="monogram">FN</div>
+        <div class="quick">
+          <div><strong>Atuação</strong>Analista de Testes Júnior | QA</div>
+          <div><strong>Localização</strong>Brasília – DF, Brasil</div>
+          <div><strong>Certificação</strong>ISTQB® CTFL</div>
+          <div><strong>Foco</strong>Testes funcionais · Regressão · BDD · PL/SQL</div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="sobre">
+      <div class="container">
+        <div class="section-kicker">01 / Sobre</div>
+        <h2>Qualidade desde o início do processo.</h2>
+        <p class="intro">Atuo na área de qualidade de software, com experiência em testes funcionais manuais, testes de regressão, elaboração de cenários e casos de teste, registro de evidências e relatórios. Também realizo validações em banco de dados Oracle utilizando PL/SQL e trabalho em ambiente ágil, em alinhamento com desenvolvedores. Possuo certificação ISTQB® CTFL e sigo estudando automação de testes para ampliar minha atuação técnica.</p>
+      </div>
+    </section>
+
+    <section id="experiencia">
+      <div class="container">
+        <div class="section-kicker">02 / Trajetória</div>
+        <h2>Experiência profissional</h2>
+        <div class="timeline">
+          <article class="card role">
+            <div class="period">Junho de 2025 – Atual</div>
+            <h3>Analista de Testes Júnior · Search Tecnologia</h3>
+            <p>Responsável pela qualidade em projeto de modernização de sistema corporativo. Execução de testes funcionais manuais, testes de regressão e testes não funcionais básicos; elaboração de casos de teste, cenários, evidências e relatórios; validação de dados em Oracle (PL/SQL); participação em dailies e alinhamento com desenvolvedores.</p>
+          </article>
+          <article class="card role">
+            <div class="period">Fevereiro de 2025 – Maio de 2025</div>
+            <h3>Analista de Testes · Estágio · Search Tecnologia</h3>
+            <p>Execução de testes funcionais manuais e de regressão, apoio na elaboração de casos de teste e relatórios de qualidade, validação de demandas solicitadas por desenvolvedores e validação de dados em Oracle (PL/SQL). Participação em cerimônias ágeis.</p>
+          </article>
+          <article class="card role">
+            <div class="period">Julho de 2024 – Fevereiro de 2025</div>
+            <h3>Service Desk · Estágio · Search Tecnologia</h3>
+            <p>Suporte técnico aos usuários, registro e acompanhamento de chamados, análise de incidentes e comunicação com equipes técnicas, desenvolvendo visão sistêmica, organização e atendimento ao cliente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <div class="container">
+        <div class="section-kicker">03 / Projetos e atuação</div>
+        <h2>Experiências aplicadas em QA</h2>
+        <p class="intro">Algumas frentes de trabalho e estudo que representam minha atuação em qualidade. Detalhes internos de sistemas corporativos não são publicados por confidencialidade.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Qualidade em modernização de sistema</h3>
+            <p>Atuação em projeto corporativo com execução de testes funcionais e regressivos, elaboração de cenários, registro de evidências e validação de dados em banco Oracle.</p>
+            <div class="tags"><span class="tag">Testes funcionais</span><span class="tag">Regressão</span><span class="tag">Oracle / PL/SQL</span></div>
+          </article>
+          <article class="card">
+            <h3>Projeto acadêmico — BDD e testes de API</h3>
+            <p>Projeto acadêmico com foco em análise de requisitos, qualidade de software, testes manuais, Behavior Driven Development (BDD) e testes de API.</p>
+            <div class="tags"><span class="tag">Análise de requisitos</span><span class="tag">BDD</span><span class="tag">Testes de API</span></div>
+          </article>
+        </div>
+        <p class="intro" style="font-size:.9rem;margin-top:16px;">Novos projetos demonstrativos de automação poderão ser adicionados aqui conforme forem desenvolvidos e publicados no GitHub.</p>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <div class="container">
+        <div class="section-kicker">04 / Conhecimentos</div>
+        <h2>Habilidades e tecnologias</h2>
+        <div class="skill-list">
+          <span>Testes funcionais</span><span>Testes de regressão</span><span>Testes manuais</span>
+          <span>BDD</span><span>PL/SQL</span><span>Oracle</span><span>Jenkins (conceitos)</span>
+          <span>Scrum</span><span>Análise de requisitos</span><span>Casos de teste</span>
+          <span>Cenários de teste</span><span>Evidências e relatórios</span><span>Qualidade de software</span>
+          <span>Testes de API (conhecimento acadêmico)</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacao">
+      <div class="container">
+        <div class="section-kicker">05 / Formação</div>
+        <h2>Formação e certificações</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <p>Universidade Católica de Brasília (UCB)</p>
+            <p>Agosto de 2023 – Dezembro de 2025</p>
+          </article>
+          <article class="card">
+            <h3>ISTQB® Certified Tester Foundation Level (CTFL)</h3>
+            <p>Certificação em fundamentos de testes de software.</p>
+          </article>
+          <article class="card">
+            <h3>Scrum Fundamentals Certified (SFC)</h3>
+            <p>Curso complementar em fundamentos de Scrum.</p>
+          </article>
+          <article class="card">
+            <h3>Outros cursos complementares</h3>
+            <p>Comunicação Não Violenta; Inteligência Artificial para Simplificar o Dia a Dia; Inteligência Emocional e Resiliência.</p>
+          </article>
+        </div>
+        <p class="intro" style="margin-top:16px;">Idioma: Inglês básico.</p>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container">
+        <div class="section-kicker">06 / Contato</div>
+        <h2>Vamos conversar?</h2>
+        <p class="intro">Estou aberto a conexões e oportunidades na área de qualidade de software.</p>
+        <div class="contact">
+          <a class="button primary" href="mailto:nascimentofernando2004@gmail.com">Enviar e-mail</a>
+          <a class="button" href="https://www.linkedin.com/in/fernando-do-nascimento-728204270/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="button" href="tel:+5561983524819">Telefone</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year">2026</span> Fernando do Nascimento · Portfólio profissional de QA</div>
+  </footer>
+</body>
+</html>
